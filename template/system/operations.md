@@ -1,6 +1,8 @@
 # Operations
 
-Commands run from the project root in {{SHELL}}. Delete any section that does not apply.
+Commands run from the project root in {{SHELL}}.
+
+<!-- setup: delete any section that does not apply -->
 
 ## Live data and services
 
@@ -20,7 +22,7 @@ Commands run from the project root in {{SHELL}}. Delete any section that does no
 
 ## Checks
 
-How a change is verified: commands, or manual steps.
+<!-- setup: say how a change is verified, with commands or manual steps -->
 
 ```
 {{CHECK_COMMANDS_OR_STEPS}}

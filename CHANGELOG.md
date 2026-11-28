@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 — 2026-11-28
+
+- The feature template moved to `work/templates/feature.md`, so every project keeps it.
+- Setup instructions are `<!-- setup: -->` comments that the prompt removes.
+- The prompt copies files with a command, and accepts a ZIP download if cloning fails.
+- Upgrading from 1.0.0: add `work/templates/feature.md`, add the new-feature sentence to `system/README.md`, and delete leftover setup instructions.
+
 ## 1.0.0 — 2026-11-28
 
 First version.

@@ -2,7 +2,7 @@
 
 These rules apply to every AI assistant working in this repository. When a rule here conflicts with your habits, this file wins. If a project rule (part B) conflicts with a shared rule (part A), part B wins.
 
-<!-- agent-system:shared:start version=1.0.0 -->
+<!-- agent-system:shared:start version=1.0.1 -->
 <!-- Shared rules from Agent-System. An upgrade replaces this block: put project rules in part B. -->
 
 ## A. Shared rules

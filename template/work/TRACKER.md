@@ -20,7 +20,7 @@
 
 ## Model and effort
 
-Fill the model column with the models available in this project.
+<!-- setup: fill the model column with the models available in this project -->
 
 | Level | Model · effort | Used for |
 |---|---|---|

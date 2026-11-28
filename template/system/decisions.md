@@ -4,4 +4,6 @@ One line per confirmed decision. Add with the next ID. To change one, add the ne
 
 ## {{AREA}}
 
-- **D-01** {{DECISION}} *(Say "Recorded from the code; owner to confirm" when it was not stated by the user.)*
+- **D-01** {{DECISION}}
+
+<!-- setup: add "Recorded from the project; owner to confirm" to a decision the user did not state -->

@@ -2,7 +2,7 @@
 
 ## Rules for changes
 
-Defaults. Adjust them to this project; for work without code, replace the code-only lines.
+<!-- setup: these are defaults; adjust them to the project, and replace code-only lines for work without code -->
 
 1. Write the simplest code that meets the step. Nothing "for later".
 2. Clear, full names using the project's words: {{PROJECT_WORDS}}.

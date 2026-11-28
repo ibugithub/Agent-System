@@ -14,7 +14,7 @@ Clone the repository into a temporary folder **outside** this project:
 
 `git clone --depth 1 https://github.com/ibugithub/Agent-System.git <temporary folder>`
 
-Use the files from the clone. Do not rebuild them from memory or from a summarised web page. If cloning fails or `template/` is missing, stop and tell me. Read the version at the top of `CHANGELOG.md`.
+Use the files from the clone. Do not rebuild them from memory or from a summarised web page. If cloning fails, ask me to download https://github.com/ibugithub/Agent-System/archive/refs/heads/main.zip, unzip it outside this project and give you the folder path. If `template/` is missing, stop and tell me. Read the version at the top of `CHANGELOG.md`.
 
 ## 2. Find which case this is
 
@@ -50,18 +50,19 @@ List every file you will create, and every existing file you would change, merge
 
 ## 6. Create the files
 
-- Copy `template/` into the project root, keeping the folder layout.
+- Copy `template/` into the project root, keeping the folder layout. Copy with a file command; do not retype files. Then edit only what needs filling.
+- Follow each `<!-- setup: ... -->` comment, then delete it. Keep the `agent-system:shared` markers.
 - In `work/TRACKER.md`, fill the model table with the models I named.
 - Fill every `{{...}}` placeholder from what you saw and what I answered. Delete rows or lines that do not apply. Never invent facts: write "Unknown; to confirm" instead.
 - Copy the shared block of `AGENTS.md` **word for word**, with its version.
-- Write one file in `system/features/` per real feature, from `_feature.md`, and add each to the map in `system/README.md`. Delete `_feature.md`. Add `system/data-model.md` if the project stores structured data. If there are no features yet, delete `system/features/`. If a template file does not apply, leave it out and remove its links.
+- Write one file in `system/features/` per real feature, from `work/templates/feature.md`, and add each to the map in `system/README.md`. Add `system/data-model.md` if the project stores structured data. If there are no features yet, remove the feature row from the map. If a template file does not apply, leave it out and remove its links.
 - Create `CLAUDE.md` only if I use Claude.
 - Put problems you noticed into *Found issues* in the tracker. Do not fix them, and do not change the project’s own files.
 
 ## 7. Check and report
 
-- No `{{` is left; every link points to a file that exists; the commands in `system/operations.md` match the project.
-- Delete the temporary clone.
+- No `{{` and no `<!-- setup:` is left; every link points to a file that exists; the commands in `system/operations.md` match the project.
+- Delete the temporary clone you created. Leave a folder I downloaded.
 - Tell me what you created, what you were unsure about, and what to check. Do not commit unless I ask.
 - Suggest the first tracker item.
 
