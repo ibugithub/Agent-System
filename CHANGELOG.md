@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 — 2026-11-28
+
+- Projects now hold the Agent-System link in `work/README.md`, so asking to upgrade or send ideas back is enough.
+- Upgrading from 1.1.0: add the "Agent system source" section to `work/README.md`.
+
 ## 1.1.0 — 2026-11-28
 
 - New `contribute-prompt.md`: sends a project's "System" findings to `IDEAS.md`.

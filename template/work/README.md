@@ -29,3 +29,7 @@ Every chat reads the tracker, and an opened file is resent with every later mess
 - Long checklists and notes go in the item's folder (`checks.md`), with a link from the tracker.
 - Log: one short sentence per line. Details belong in `plan.md`.
 - Delete closed rows in open work and rejected found issues; remove a finished item's steps.
+
+## Agent system source
+
+https://github.com/ibugithub/Agent-System — when the user asks to upgrade the agent system, follow its `master-prompt.md`; to send system ideas back, its `contribute-prompt.md`. Use a fresh clone of it.

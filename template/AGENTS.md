@@ -2,7 +2,7 @@
 
 These rules apply to every AI assistant working in this repository. When a rule here conflicts with your habits, this file wins. If a project rule (part B) conflicts with a shared rule (part A), part B wins.
 
-<!-- agent-system:shared:start version=1.1.0 -->
+<!-- agent-system:shared:start version=1.2.0 -->
 <!-- Shared rules from Agent-System. An upgrade replaces this block: put project rules in part B. -->
 
 ## A. Shared rules
@@ -44,7 +44,7 @@ While working on anything, you may see a bug, a risk or a possible improvement o
 2. Check *Found issues* in the tracker for a duplicate; if new, add one line (date, what, where, impact).
 3. Mention it in your final message. Say whether you confirmed it or only suspect it.
 
-The user decides which become `W-NNN` items. If the idea is about **this way of working** (these rules, folders or templates), add it with the type "System", so the user can carry it to Agent-System.
+The user decides which become `W-NNN` items. If the idea is about **this way of working** (these rules, folders or templates), add it with the type "System", so the user can carry it to Agent-System (source link in `work/README.md`).
 
 ### A5. Rules for changes
 
