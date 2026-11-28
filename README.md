@@ -18,7 +18,7 @@ Open [master-prompt.md](master-prompt.md), copy the part below the line, and pas
 ## Improve it
 
 1. An assistant notes a "System" finding in a project's tracker.
-2. Add it to [IDEAS.md](IDEAS.md).
+2. Paste the part below the line in [contribute-prompt.md](contribute-prompt.md) into that project. After your approval it adds the idea to [IDEAS.md](IDEAS.md).
 3. When it proves useful, change `template/`, raise the version in [CHANGELOG.md](CHANGELOG.md), and try the prompt in an empty folder.
 
 Rules for changing this repository: [AGENTS.md](AGENTS.md).

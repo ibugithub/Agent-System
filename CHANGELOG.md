@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 — 2026-11-28
+
+- New `contribute-prompt.md`: sends a project's "System" findings to `IDEAS.md`.
+- Upgrading from 1.0.1: only the version in the shared block changes.
+
 ## 1.0.1 — 2026-11-28
 
 - The feature template moved to `work/templates/feature.md`, so every project keeps it.
