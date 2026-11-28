@@ -15,6 +15,19 @@ A small file system that makes building with AI assistants cheaper and steadier.
 
 Open [master-prompt.md](master-prompt.md), copy the part below the line, and paste it into a chat opened in your project. The same prompt handles new projects, existing projects and upgrades.
 
+## Keeping cost low
+
+Habits for the person using it. Projects do not load this file.
+
+- Start a new chat after each task: every reply re-sends the whole chat.
+- Use the strongest model only where it matters; match model and effort to the step, but do not under-power risky work.
+- Choose model and effort at the start of a chat; switching midway can cost more.
+- Do not resume a large chat after a long break; start a fresh one.
+- Ask precisely (what to change, the expected result, when to stop) and send related points in one message.
+- Turn off connectors and skills you do not use.
+
+To see what each prompt costs, install the optional [token report](tools/token-report/README.md) (Claude Code only).
+
 ## Improve it
 
 1. An assistant notes a "System" finding in a project's tracker.

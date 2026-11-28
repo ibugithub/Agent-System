@@ -8,7 +8,7 @@ Each step fits one chat and names what to read.
   - Read:
   - Do:
   - Done when: (AC-x)
-  - Result: (after: date, files, checks)
+  - Result: (after; max 2 lines: date, what changed, anything unsure)
 
 ## Verify
 

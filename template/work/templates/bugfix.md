@@ -10,3 +10,4 @@
 - [ ] S1 — reproduce, with a failing test where possible
 - [ ] S2 — fix; tests pass
 - [ ] Verify: user confirms
+- **Result:** (after; max 2 lines: date, what changed, anything unsure)

@@ -2,7 +2,7 @@
 
 These rules apply to every AI assistant working in this repository. When a rule here conflicts with your habits, this file wins. If a project rule (part B) conflicts with a shared rule (part A), part B wins.
 
-<!-- agent-system:shared:start version=1.2.0 -->
+<!-- agent-system:shared:start version=1.3.0 -->
 <!-- Shared rules from Agent-System. An upgrade replaces this block: put project rules in part B. -->
 
 ## A. Shared rules
@@ -19,7 +19,7 @@ These rules apply to every AI assistant working in this repository. When a rule 
 The user often starts a fresh chat to save tokens.
 
 1. Read **only** `work/TRACKER.md`.
-2. Then read only what the current item and step name; in a long file, only that part.
+2. Then read only what the current item and step name. In a long file, search for the heading and read only that part (`plan.md`: shared notes and the current step).
 3. Need to understand the system? Read the matching `system/` file **before** exploring the project. Search before opening large files; open only the part you need.
 4. "continue" means: do the **Next** step under *Current focus* in the tracker. If unclear, ask first.
 
@@ -59,7 +59,9 @@ Read `system/engineering-standards.md` before your first change in a chat.
 
 1. Run the fitting checks (`system/operations.md`) and report results honestly.
 2. Update `system/` docs if behaviour, structure, data or commands changed.
-3. Tick the step in `plan.md`; update the tracker: date, summary, current focus, status in A and B, open work, found issues, and the log (newest first, last 6 lines). Keep within the size limits in `work/README.md`.
+3. Update the work docs once, at the end, with small direct edits (no scripts), within the size limits in `work/README.md`:
+   - `plan.md`: tick the step; result note of at most 2 lines.
+   - Tracker: date, summary, current focus, status in A and B, open work, found issues, log (newest first, last 6 lines). Don't repeat result details.
 4. Tell the user what changed, check results, anything unsure, and what to check by hand. Suggest a fresh chat for the next step.
 
 <!-- agent-system:shared:end -->

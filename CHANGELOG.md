@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 — 2026-11-28
+
+- Token-saving rules: read only the needed part of long files; update work docs once with direct edits; 2-line result notes; no result details repeated in the tracker.
+- Finished items: shorter tracker rows, and their folders are not read or searched unless asked. Temporary item docs are read only when a step names them.
+- `README.md`: new "Keeping cost low" habits.
+- New optional tool `tools/token-report/` (Claude Code only): reports what each prompt cost. Installed once per computer; projects do not receive it.
+- Upgrading from 1.2.0: replace the shared block; in `work/README.md` extend the "When done" line, add the temporary-docs line and the `checks.md` sentence; update the result line in `work/templates/plan.md` and add one to `bugfix.md`.
+
 ## 1.2.0 — 2026-11-28
 
 - Projects now hold the Agent-System link in `work/README.md`, so asking to upgrade or send ideas back is enough.

@@ -7,6 +7,7 @@ This repository holds the agent system that other projects copy. These rules are
 | `master-prompt.md` | what the user pastes into a project |
 | `contribute-prompt.md` | what the user pastes into a project to send ideas back |
 | `template/` | the files a project receives, with `{{...}}` placeholders |
+| `tools/` | optional helpers a user installs once; not part of a project |
 | `IDEAS.md` | improvements not yet applied |
 | `CHANGELOG.md` | versions, newest first |
 
