@@ -1,0 +1,77 @@
+# Instructions for AI assistants
+
+These rules apply to every AI assistant working in this repository. When a rule here conflicts with your habits, this file wins. If a project rule (part B) conflicts with a shared rule (part A), part B wins.
+
+<!-- agent-system:shared:start version=1.0.0 -->
+<!-- Shared rules from Agent-System. An upgrade replaces this block: put project rules in part B. -->
+
+## A. Shared rules
+
+### A1. Where things are
+
+| Folder | Purpose | When to read |
+|---|---|---|
+| `work/` | what we are changing: tracker and work items | start of every chat |
+| `system/` | how the system works today | only the file you need (map: `system/README.md`) |
+
+### A2. Start of every chat (keep it cheap)
+
+The user often starts a fresh chat to save tokens.
+
+1. Read **only** `work/TRACKER.md`.
+2. Then read only what the current item and step name; in a long file, only that part.
+3. Need to understand the system? Read the matching `system/` file **before** exploring the project. Search before opening large files; open only the part you need.
+4. "continue" means: do the **Next** step under *Current focus* in the tracker. If unclear, ask first.
+
+### A3. How work is done
+
+Every piece of work (new feature, improvement or fix) is a tracker item (`W-NNN`). Rules and templates: `work/README.md`.
+
+- FEAT / IMP: Brief → Design → Plan → Build → Verify. FIX: Plan → Build → Verify.
+- Never skip a stage or pass an approval without the user's explicit "yes".
+- While the user is discussing, change nothing in the project.
+- Save the user's preferences and reference material in the item's folder (`preferences.md`, `references/`) **as they come up**, without being asked; the chat will be lost.
+- One plan step per chat.
+- A decision is real only when written in `system/decisions.md` or the item's `design.md`.
+- A new request that is not in the tracker: add it there first.
+- Ask the user about choices as short multiple-choice questions with a recommended option.
+
+### A4. Note what you find
+
+While working on anything, you may see a bug, a risk or a possible improvement outside the current step.
+
+1. Do not fix it now.
+2. Check *Found issues* in the tracker for a duplicate; if new, add one line (date, what, where, impact).
+3. Mention it in your final message. Say whether you confirmed it or only suspect it.
+
+The user decides which become `W-NNN` items. If the idea is about **this way of working** (these rules, folders or templates), add it with the type "System", so the user can carry it to Agent-System.
+
+### A5. Rules for changes
+
+Read `system/engineering-standards.md` before your first change in a chat.
+
+- Simplest change that meets the step; follow nearby patterns; no unrelated changes.
+- Ask before anything that changes live or shared data or a service, or that cannot be undone.
+- Never put secrets in code, logs or messages. Never print environment files.
+- Never weaken a test or check to make it pass.
+
+### A6. When you finish a step
+
+1. Run the fitting checks (`system/operations.md`) and report results honestly.
+2. Update `system/` docs if behaviour, structure, data or commands changed.
+3. Tick the step in `plan.md`; update the tracker: date, summary, current focus, status in A and B, open work, found issues, and the log (newest first, last 6 lines). Keep within the size limits in `work/README.md`.
+4. Tell the user what changed, check results, anything unsure, and what to check by hand. Suggest a fresh chat for the next step.
+
+<!-- agent-system:shared:end -->
+
+## B. Project rules
+
+An upgrade never changes this part.
+
+### B1. The project
+
+{{PROJECT_NAME}}: {{ONE_LINE_DESCRIPTION_AND_STACK}}
+
+### B2. Rules of this project
+
+{{PROJECT_RULES: bullet list, for example who does Git work, whether the assistant may open a browser, which database is live, files never to edit by hand}}
