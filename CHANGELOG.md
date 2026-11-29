@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.0 — 2026-11-29
+
+- Work has a size, separate from its type: **Epic** (brief, design, plan, one step per chat) or **Task** (at most one short plan, one tracker row, finished in one go). The assistant asks the size unless the user names it.
+- New template `work/templates/task.md`; `bugfix.md` is now the plan of a FIX Task, without numbered steps.
+- The tracker lists only work that is not started or that the assistant has not finished. Items waiting only for the user's checks move to the new `work/WAITING.md`; finished items are deleted, not marked done. The tracker has no Summary section, states the next free ID, and marks items waiting for the user with `👤`.
+- Upgrading from 1.3.0: replace the shared block; update the rules in `work/README.md`; add `task.md` and `work/WAITING.md`; update `bugfix.md` and `plan.md`. In the tracker: add a Size column at the end of section A (`—` for existing items), the Size line and the new section B heading; update the header lines and legend; set the next free ID above every ID ever used; after the user agrees, move items that wait only for checks to `WAITING.md`, delete finished rows, and move anything still open in the Summary to open work before removing it.
+
 ## 1.3.0 — 2026-11-28
 
 - Token-saving rules: read only the needed part of long files; update work docs once with direct edits; 2-line result notes; no result details repeated in the tracker.

@@ -71,5 +71,5 @@ List every file you will create, and every existing file you would change, merge
 1. Compare the version in the project's shared block with `CHANGELOG.md`. If equal, say so and stop.
 2. Show me the changes since that version and which files they affect. Wait for yes.
 3. Replace only the text between the `agent-system:shared` markers in `AGENTS.md`. If someone edited that text in this project, show the difference and ask.
-4. Add new templates or sections from the changelog without removing project content. Never replace the tracker, work items or `system/` documents.
+4. Add new templates or sections from the changelog without removing project content. Never replace the tracker, work items or `system/` documents; reshape or remove content in them only where the changelog says so, after showing me what changes and getting my yes.
 5. Report as in step 7.

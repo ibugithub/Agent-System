@@ -1,18 +1,13 @@
 # {{PROJECT_NAME}} — Work Tracker
 
-**Last updated:** {{DATE}} ({{WHAT_CHANGED}})  
-**Purpose:** one place to see what is done, what is open, and what comes next. A new chat reads this file first.  
-**Details:** `work/items/<ID>/` (brief, design, plan). How the project works today: `system/README.md`.
+**Last updated:** {{DATE}} · **Next free ID:** W-001  
+**Purpose:** only work that is not started or not finished by the assistant. A new chat reads this file first.  
+**Waiting for the user's checks:** [WAITING.md](WAITING.md) (read only when a result is reported).  
+**Details:** `work/items/<ID>/`. How the project works today: `system/README.md`.
 
-**Legend:** ✅ done · 🟡 in progress · ⬜ not started  
-**Types:** FEAT new feature · IMP improve existing · FIX bug
-
-## Summary
-
-| Area | Status |
-|---|---|
-| Current project | {{STATE_TODAY}} |
-| Documentation system (`system/`, `work/`) | ✅ {{DATE}} |
+**Legend:** 🟡 in progress · ⬜ not started · 👤 user decision or test needed  
+**Types:** FEAT new feature · IMP improve existing · FIX bug  
+**Size:** Epic (planned, several steps) · Task (one go) · — not chosen yet
 
 ## Current focus
 
@@ -33,12 +28,12 @@
 
 ## A. Items
 
-| ID | Type | Title | Stage | Status | Model · effort |
-|---|---|---|---|---|---|
+| ID | Type | Title | Stage | Status | Model · effort | Size |
+|---|---|---|---|---|---|---|
 
-## B. Steps of items in progress
+## B. Steps of Epics in progress
 
-One table per started item, copied in short form from its `plan.md`.
+One table per started Epic, copied in short form from its `plan.md`.
 
 ## C. Open work carried over
 

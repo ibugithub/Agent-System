@@ -2,7 +2,7 @@
 
 These rules apply to every AI assistant working in this repository. When a rule here conflicts with your habits, this file wins. If a project rule (part B) conflicts with a shared rule (part A), part B wins.
 
-<!-- agent-system:shared:start version=1.3.0 -->
+<!-- agent-system:shared:start version=1.4.0 -->
 <!-- Shared rules from Agent-System. An upgrade replaces this block: put project rules in part B. -->
 
 ## A. Shared rules
@@ -21,17 +21,19 @@ The user often starts a fresh chat to save tokens.
 1. Read **only** `work/TRACKER.md`.
 2. Then read only what the current item and step name. In a long file, search for the heading and read only that part (`plan.md`: shared notes and the current step).
 3. Need to understand the system? Read the matching `system/` file **before** exploring the project. Search before opening large files; open only the part you need.
-4. "continue" means: do the **Next** step under *Current focus* in the tracker. If unclear, ask first.
+4. If the user reports a check result, read `work/WAITING.md` too.
+5. "continue" means: do the **Next** step under *Current focus* in the tracker. If unclear, ask first.
 
 ### A3. How work is done
 
 Every piece of work (new feature, improvement or fix) is a tracker item (`W-NNN`). Rules and templates: `work/README.md`.
 
-- FEAT / IMP: Brief → Design → Plan → Build → Verify. FIX: Plan → Build → Verify.
+- Every item has a size. **Epic** (big, several sub-tasks): Brief → Design → Plan → Build → Verify. **Task** (simple, one go): at most one short plan → Build → Verify.
+- If the user did not name the size, suggest Epic or Task with a short reason and wait for the answer before starting.
 - Never skip a stage or pass an approval without the user's explicit "yes".
 - While the user is discussing, change nothing in the project.
 - Save the user's preferences and reference material in the item's folder (`preferences.md`, `references/`) **as they come up**, without being asked; the chat will be lost.
-- One plan step per chat.
+- Epic: one plan step per chat. Task: the whole work in one chat. If a Task turns out to need steps or a design choice, stop and ask to make it an Epic.
 - A decision is real only when written in `system/decisions.md` or the item's `design.md`.
 - A new request that is not in the tracker: add it there first.
 - Ask the user about choices as short multiple-choice questions with a recommended option.
@@ -61,7 +63,9 @@ Read `system/engineering-standards.md` before your first change in a chat.
 2. Update `system/` docs if behaviour, structure, data or commands changed.
 3. Update the work docs once, at the end, with small direct edits (no scripts), within the size limits in `work/README.md`:
    - `plan.md`: tick the step; result note of at most 2 lines.
-   - Tracker: date, summary, current focus, status in A and B, open work, found issues, log (newest first, last 6 lines). Don't repeat result details.
+   - The item's `checks.md`: open hand checks only.
+   - Tracker: date, current focus, status in A and B, open work, found issues, log (newest first, last 6 lines). Don't repeat result details.
+   - If only the user's checks or sign-off are left, move the item to `work/WAITING.md` and remove it from the tracker (`work/README.md`).
 4. Tell the user what changed, check results, anything unsure, and what to check by hand. Suggest a fresh chat for the next step.
 
 <!-- agent-system:shared:end -->

@@ -8,7 +8,7 @@ A small file system that makes building with AI assistants cheaper and steadier.
 |---|---|
 | `AGENTS.md` | rules for every assistant: shared part (upgradable) and project part |
 | `CLAUDE.md` | Claude-only rules; imports `AGENTS.md` |
-| `work/` | tracker, work items, templates |
+| `work/` | tracker, list of items waiting for your checks, work items, templates |
 | `system/` | how the project works today |
 
 ## Use it
@@ -19,6 +19,7 @@ Open [master-prompt.md](master-prompt.md), copy the part below the line, and pas
 
 Habits for the person using it. Projects do not load this file.
 
+- Name the size when you ask for work: "this is a task" (one go) or "this is an epic" (planned, in steps).
 - Start a new chat after each task: every reply re-sends the whole chat.
 - Use the strongest model only where it matters; match model and effort to the step, but do not under-power risky work.
 - Choose model and effort at the start of a chat; switching midway can cost more.

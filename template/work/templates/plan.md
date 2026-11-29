@@ -2,7 +2,7 @@
 
 **Status:** Draft | Approved (date) · **Steps done:** 0/N
 
-Each step fits one chat and names what to read.
+For an Epic. Each step fits one chat and names what to read.
 
 - [ ] S1 — <title> (model: <model> · <effort>)
   - Read:
