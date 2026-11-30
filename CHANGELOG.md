@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.0 — 2026-11-30
+
+- New structure rules: build as small systems with one job and a small entry point, used one way. Designs name the systems and how they connect.
+- Upgrading from 1.4.0: replace the shared block; add the "Structure: small systems" section to `system/engineering-standards.md` (keep the project's own rules); add the "Systems" line to `work/templates/design.md`.
+
 ## 1.4.0 — 2026-11-29
 
 - Work has a size, separate from its type: **Epic** (brief, design, plan, one step per chat) or **Task** (at most one short plan, one tracker row, finished in one go). The assistant asks the size unless the user names it.
