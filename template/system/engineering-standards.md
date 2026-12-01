@@ -28,10 +28,34 @@ The project is a set of small systems that together make the bigger one. Anyone 
 7. Describe each system in `system/`: its folder, job, entry point and who uses it.
 8. Change existing parts only where they connect to the new system. Reorganise old work only when a step says so.
 
+## Tests
+
+<!-- setup: leave out this section if the project has nothing to test automatically -->
+
+Follow the industry standard:
+
+- **Test pyramid:** many small tests, few large ones.
+- **FIRST:** fast, independent of each other, repeatable (any computer, date or order), self-checking, written together with the code.
+- **Test behaviour, not how it is built.** Replace (mock) only what is outside the project's control.
+- **One reason to fail:** a test checks one behaviour, and its name says which.
+- **Coverage is a hint, never a goal.**
+- **Content is validated where it enters, not tested.**
+
+Before adding a test, answer all four. If one answer is wrong, don't add it:
+
+1. **What does it catch?** Name one realistic mistake in the code.
+2. **Is it caught already** by a test or checker? Search first. If nearly, extend that one.
+3. **Is there a smaller way?** One more case in an existing test, made-up data, a lower level.
+4. **Does it stay right when the content changes?** It must fail only because the code is wrong.
+
+- Made-up data only; never live data, real accounts or the network.
+- Never remove a test because it is slow. Remove one only when its code is gone, or another test or checker catches the same mistakes and the user agrees.
+- At the end of a step, list every new test with the mistake it catches. The user may have any of them taken out before the step counts as done.
+
 ## Definition of Done (each step)
 
 - The step's "done when" check is met.
-- Changed behaviour has tests where the project can test it; the checks in operations.md pass.
+- Changed behaviour has tests (new or existing) where the project can test it; the checks in operations.md pass.
 - No unrelated changes, secrets or debug leftovers.
 - `system/` docs updated if behaviour, structure, data or commands changed.
 - The item's plan ticked and `work/TRACKER.md` updated.

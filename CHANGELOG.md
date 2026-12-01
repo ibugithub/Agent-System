@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.0 — 2026-12-01
+
+- New testing rules: follow the industry standard, and answer four questions before a test is added, so that no duplicate or unnecessary tests come in. Each step lists its new tests for the user.
+- Upgrading from 1.5.0: replace the shared block; add the "Tests" section to `system/engineering-standards.md` (keep the project's own testing rules; leave it out where nothing is tested automatically) and update the tests line in its Definition of Done. Existing tests are not rewritten for it.
+
 ## 1.5.0 — 2026-11-30
 
 - New structure rules: build as small systems with one job and a small entry point, used one way. Designs name the systems and how they connect.
