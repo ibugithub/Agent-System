@@ -14,6 +14,7 @@
 8. Comment the "why". Never swallow an error silently.
 9. No new dependency unless truly needed; say why.
 10. Check which data or service you are touching before any write (operations.md).
+11. **Solve the kind, not the case.** Before adding a check or a special case for one value (one key, one file, one word), ask: is this value one example of a bigger kind? If yes, write one rule for the whole kind (example: one list of allowed keys, not one check per wrong key). If a rule for that kind already exists, extend it instead of writing a new one.
 
 ## Structure: small systems
 
@@ -41,12 +42,13 @@ Follow the industry standard:
 - **Coverage is a hint, never a goal.**
 - **Content is validated where it enters, not tested.**
 
-Before adding a test, answer all four. If one answer is wrong, don't add it:
+Before adding a test, answer all five. If one answer is wrong, don't add it:
 
 1. **What does it catch?** Name one realistic mistake in the code.
 2. **Is it caught already** by a test or checker? Search first. If nearly, extend that one.
 3. **Is there a smaller way?** One more case in an existing test, made-up data, a lower level.
 4. **Does it stay right when the content changes?** It must fail only because the code is wrong.
+5. **Is it one of many?** If the test checks one value and the same mistake can happen with many other values, test the general rule once with a made-up value. A test you would need to copy for every new value is the wrong test, and the code under it is usually wrong too ("Solve the kind, not the case").
 
 - Made-up data only; never live data, real accounts or the network.
 - Never remove a test because it is slow. Remove one only when its code is gone, or another test or checker catches the same mistakes and the user agrees.

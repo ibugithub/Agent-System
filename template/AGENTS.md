@@ -2,7 +2,7 @@
 
 These rules apply to every AI assistant working in this repository. When a rule here conflicts with your habits, this file wins. If a project rule (part B) conflicts with a shared rule (part A), part B wins.
 
-<!-- agent-system:shared:start version=1.7.0 -->
+<!-- agent-system:shared:start version=1.8.0 -->
 <!-- Shared rules from Agent-System. An upgrade replaces this block: put project rules in part B. -->
 
 ## A. Shared rules
@@ -55,7 +55,7 @@ Read `system/engineering-standards.md` before your first change in a chat.
 - Simplest change that meets the step; follow nearby patterns; no unrelated changes.
 - Ask before anything that changes live or shared data or a service, or that cannot be undone.
 - Never put secrets in code, logs or messages. Never print environment files.
-- Never weaken a test or check to make it pass. Add no duplicate or unnecessary test: answer its four questions first (same file).
+- Never weaken a test or check to make it pass. Add no duplicate or unnecessary test: answer its five questions first (same file).
 
 ### A6. When you finish a step
 

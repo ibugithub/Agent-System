@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0 — 2026-12-02
+
+- New rule for changes "Solve the kind, not the case": a check for one value that is one example of a bigger kind becomes one rule for the whole kind, or extends the rule that already exists.
+- New fifth question before a test, "Is it one of many?": a test that would need a copy for every new value is the wrong test.
+- Upgrading from 1.7.0: replace the shared block; in `system/engineering-standards.md` add rule 11 to the rules for changes and the fifth test question, and change "all four" to "all five".
+
 ## 1.7.0 — 2026-12-02
 
 - New shared section A7 "How to write to the user": answer first, short sentences, name things instead of "it", say where each file or page is and what it does, connect each sentence to the one before, explain inside words, say why a fact matters, end with numbered next steps.
