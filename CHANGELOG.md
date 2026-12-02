@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.7.0 — 2026-12-02
+
+- New shared section A7 "How to write to the user": answer first, short sentences, name things instead of "it", say where each file or page is and what it does, connect each sentence to the one before, explain inside words, say why a fact matters, end with numbered next steps.
+- Upgrading from 1.6.0: replace the shared block. If the project has its own plain-language rule, keep it in part B or point it to A7.
+
 ## 1.6.0 — 2026-12-01
 
 - New testing rules: follow the industry standard, and answer four questions before a test is added, so that no duplicate or unnecessary tests come in. Each step lists its new tests for the user.
