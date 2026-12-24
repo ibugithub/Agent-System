@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.10.0 — 2026-12-24
+
+- A7 "How to write to the user" now asks for super easy, everyday words that someone who does not write code understands, and says how to explain something: one thing at a time; what it is, what it does, a small real example, then why we need it; no comparisons with outside things; fewer words, not more, when the user does not understand. Shorter wording for the older rules.
+- Upgrading from 1.9.0: replace the shared block.
+
 ## 1.9.0 — 2026-12-02
 
 - New "Running tests" rules: a quick run while building that never counts as proof, and a full run at the end of every step; a run is green only when it says so itself; written time limits; plant the same faults before and after a change to shared test data; a saved test database has a key and one test against a fresh one.

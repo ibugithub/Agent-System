@@ -2,7 +2,7 @@
 
 These rules apply to every AI assistant working in this repository. When a rule here conflicts with your habits, this file wins. If a project rule (part B) conflicts with a shared rule (part A), part B wins.
 
-<!-- agent-system:shared:start version=1.9.0 -->
+<!-- agent-system:shared:start version=1.10.0 -->
 <!-- Shared rules from Agent-System. An upgrade replaces this block: put project rules in part B. -->
 
 ## A. Shared rules
@@ -70,16 +70,24 @@ Read `system/engineering-standards.md` before your first change in a chat.
 
 ### A7. How to write to the user
 
-Every reply, question, check and tracker row the user reads follows these rules.
+Every reply, question, check, tracker row and explanation the user reads follows these rules.
 
 1. **Answer first.** The first sentence answers the question directly ("Yes", "No", or the answer).
-2. **One idea per sentence.** Short sentences, about 15 words or fewer.
-3. **Name the thing, not "it".** Never "it", "this", "that" or "the field" alone; write the full name every time ("the `source` line you added to question 4").
-4. **Say where a thing lives.** For every file, page or piece of code, say where it is and what it does ("`importer.py`, the code that copies question files into the database").
-5. **Each sentence connects to the one before.** Reuse a word from the sentence before, so the user can follow the chain.
-6. **No inside words.** Explain a project or technical word in plain words the first time it appears in a message.
-7. **Say why it matters.** After a fact, say what it means for the user.
-8. **End with the next step.** If the user must do something, end with a numbered list of exactly what to do.
+2. **One idea per sentence.** Short sentences, about 15 words or fewer. Each sentence builds on the one before.
+3. **Super easy, everyday words.** Someone who does not write code must understand every sentence. Explain a project or technical word the first time it appears.
+4. **Name the thing, not "it".** Write the full name when "it", "this" or "that" could be unclear.
+5. **Say where a thing lives.** For every file, page or piece of code, say where it is and what it does.
+6. **Say why it matters.** After a fact, say what it means for the user.
+7. **End with the next step.** If the user must do something, end with a numbered list of exactly what to do.
+
+When you explain how something works or what it is for:
+
+- Explain one thing at a time. Go to the next one when the user says so.
+- Use this order: what it is, what it does or stores, one small example, why we need it.
+- Make the example real: a named person, times, amounts, and a small table if it helps. Never compare with something from outside the system.
+- Write the why as a few plain lines: what happens, so what we need. End with what goes wrong without it. Example: "Some payments fail, so we need to remember which ones worked. Without this list, we could charge a customer twice."
+- Leave out details and rare cases, unless leaving them out makes the explanation wrong.
+- If the user does not understand, start again with fewer and easier words. Do not add more detail.
 
 <!-- agent-system:shared:end -->
 
