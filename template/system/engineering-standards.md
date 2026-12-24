@@ -50,9 +50,18 @@ Before adding a test, answer all five. If one answer is wrong, don't add it:
 4. **Does it stay right when the content changes?** It must fail only because the code is wrong.
 5. **Is it one of many?** If the test checks one value and the same mistake can happen with many other values, test the general rule once with a made-up value. A test you would need to copy for every new value is the wrong test, and the code under it is usually wrong too ("Solve the kind, not the case").
 
-- Made-up data only; never live data, real accounts or the network.
+- Made-up data only; never live data, real accounts or the network. A guard in the test settings makes a test fail that tries, also when the code swallows the error.
+- Data that no test changes is prepared once per class or file. A test of a failure halfway keeps its own full, clean start.
 - Never remove a test because it is slow. Remove one only when its code is gone, or another test or checker catches the same mistakes and the user agrees.
 - At the end of a step, list every new test with the mistake it catches. The user may have any of them taken out before the step counts as done.
+
+### Running tests
+
+- **Two runs** (commands in operations.md). Quick, while building: the small tests and those of the changed part. It says what it left out and never counts as proof. Full: every test, at the end of every step.
+- **Green only when the run says so itself:** its last line says it passed and how many tests ran. No tests, a stopped process, an unexpected success or a crash is red. Fewer tests than last time needs a reason.
+- **Time limits** for quick and full are written in operations.md. Look at speed only when one is passed.
+- **After a change to shared test data**, plant the same few faults before and after, and compare which tests fail, test by test. "Still green" does not show that the tests still catch mistakes.
+- **A saved, prepared test database** (if used) has a key of everything it depends on, and one test compares it with a fresh one. An outdated copy hides broken migrations.
 
 ## Definition of Done (each step)
 

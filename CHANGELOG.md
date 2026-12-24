@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.0 — 2026-12-02
+
+- New "Running tests" rules: a quick run while building that never counts as proof, and a full run at the end of every step; a run is green only when it says so itself; written time limits; plant the same faults before and after a change to shared test data; a saved test database has a key and one test against a fresh one.
+- The "made-up data only" rule gets a guard in the test settings; data no test changes is prepared once per class.
+- Upgrading from 1.8.0: replace the shared block; in `system/engineering-standards.md` add the two test lines and the "Running tests" section; in `system/operations.md` add the quick and full runs, the passed line and the time limits under Checks. Where nothing is tested automatically, leave them out.
+
 ## 1.8.0 — 2026-12-02
 
 - New rule for changes "Solve the kind, not the case": a check for one value that is one example of a bigger kind becomes one rule for the whole kind, or extends the rule that already exists.

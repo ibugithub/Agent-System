@@ -22,11 +22,13 @@ Commands run from the project root in {{SHELL}}.
 
 ## Checks
 
-<!-- setup: say how a change is verified, with commands or manual steps -->
+<!-- setup: say how a change is verified, with commands or manual steps. Where tests run automatically, also give the quick and the full run, what a passed run prints, and the time limit of each (engineering-standards.md, Running tests). -->
 
 ```
 {{CHECK_COMMANDS_OR_STEPS}}
 ```
+
+{{TEST_RUNS: quick and full commands, the line a passed run ends with, time limits; delete if nothing is tested automatically}}
 
 ## Environment variables (names only; never print values)
 
