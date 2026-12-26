@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.12.0 — 2026-12-26
+
+- A7 now starts with what the reader really wants to know. A reply gives the best answer to that need and keeps it the center.
+- A7 now says to bring in information that makes the main point clearer or more complete, even if the user did not ask for it. This replaces "Give background only when the reader needs it".
+- A topic that may matter later is saved in the work item's notes and mentioned in one line. If it affects the user's current decision, it is explained right away.
+- Upgrading from 1.11.0: replace the shared block. The numbers of the later A7 rules moved up by 2, so update any project file that names a rule by its number.
+
 ## 1.11.0 — 2026-12-26
 
 - A7 is now "How to write everything". It covers replies and all writing: documents, plans, checks, code comments and docstrings. It says to start with the main point, connect each sentence to the one before it, say whose change it is, put technical details after the simple explanation, never hide a cost or risk, and discuss one question at a time.

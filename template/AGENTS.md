@@ -2,7 +2,7 @@
 
 These rules apply to every AI assistant working in this repository. When a rule here conflicts with your habits, this file wins. If a project rule (part B) conflicts with a shared rule (part A), part B wins.
 
-<!-- agent-system:shared:start version=1.11.0 -->
+<!-- agent-system:shared:start version=1.12.0 -->
 <!-- Shared rules from Agent-System. An upgrade replaces this block: put project rules in part B. -->
 
 ## A. Shared rules
@@ -74,43 +74,45 @@ These rules are required in every chat. They cover every reply and everything yo
 
 **Main idea**
 
-1. Start with the main point or question, in bold.
-2. Say where it came from. If the client asked for it, show their exact words.
-3. Start from what the reader knows, then add what is new.
-4. Connect each sentence to the one before it. Give background only when the reader needs it.
+1. First work out what the reader really wants to know. For a reply, use what is already in this chat: what the user understands, and where they got stuck.
+2. Start with the main point or question, in bold. In a reply, this is the best answer to the user's real need. Keep it the center of everything that follows.
+3. Say where it came from. If the client asked for it, show their exact words.
+4. Start from what the reader knows, then add what is new.
+5. Connect each sentence to the one before it. Bring in the information that makes the main point clearer or more complete, such as an example, a picture of the data or a missing fact, and put it where it helps. Look it up when the answer needs it, even if the user did not ask for it.
+6. If something belongs to another topic but may matter later, save it in the work item's notes and mention it in one line at the end. If it affects the user's current decision, explain it now.
 
 **Words and examples**
 
-5. Use short sentences and easy words that a 5th grader knows. Explain a technical word where it first appears.
-6. Write the full name of a thing when "it", "this" or "that" could be unclear.
-7. Use one real example with the same names and numbers all the way through. Never compare with things outside the system.
-8. For a change, say what changes, whose it is, where it happens, and how it was before and is now.
-9. For a file, page or piece of code, say where it is and what it does.
+7. Use short sentences and easy words that a 5th grader knows. Explain a technical word where it first appears.
+8. Write the full name of a thing when "it", "this" or "that" could be unclear.
+9. Use one real example with the same names and numbers all the way through. Never compare with things outside the system.
+10. For a change, say what changes, whose it is, where it happens, and how it was before and is now.
+11. For a file, page or piece of code, say where it is and what it does.
 
 **Balance with technical details**
 
-10. Put the simple explanation first and the technical details after it.
-11. Keep code, commands, button labels, and table and class names exact.
-12. Never hide a cost, limit, risk or condition to make the text simpler.
-13. Keep notes that only an AI reads, such as the tracker, short and exact.
-14. In a code comment or docstring, say in easy words what the code does and why it is needed. Keep it short, and don't repeat what the code already shows.
+12. Put the simple explanation first and the technical details after it.
+13. Keep code, commands, button labels, and table and class names exact.
+14. Never hide a cost, limit, risk or condition to make the text simpler.
+15. Keep notes that only an AI reads, such as the tracker, short and exact.
+16. In a code comment or docstring, say in easy words what the code does and why it is needed. Keep it short, and don't repeat what the code already shows.
 
 **Talking with the user**
 
-15. When the user shares an idea, answer it first: what is right, what needs fixing, and why.
-16. Discuss one question at a time. Give the choices and a recommendation, and end with the decision needed.
-17. If the user doesn't understand, find the missing piece and explain it in a new way.
-18. If the user must do something, end with numbered steps that say exactly what to do.
+17. When the user shares an idea, answer it first: what is right, what needs fixing, and why.
+18. Discuss one question at a time. Give the choices and a recommendation, and end with the decision needed.
+19. If the user doesn't understand, find the missing piece and explain it in a new way.
+20. If the user must do something, end with numbered steps that say exactly what to do.
 
 **Steps and checks**
 
-19. Use one numbered list, in order. Say what to do, why, and what the reader should see.
-20. Put setup in the step that needs it. Keep basic checks apart from checks that need extra setup.
-21. If the reader compares two apps, say what to write down and where to use it.
+21. Use one numbered list, in order. Say what to do, why, and what the reader should see.
+22. Put setup in the step that needs it. Keep basic checks apart from checks that need extra setup.
+23. If the reader compares two apps, say what to write down and where to use it.
 
 **Before finishing**
 
-22. Read it from the top as a new reader. Fix anything unclear, and remove anything repeated.
+24. Read it from the top as a new reader. Fix anything unclear, and remove anything repeated.
 
 <!-- agent-system:shared:end -->
 
