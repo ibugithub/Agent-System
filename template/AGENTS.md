@@ -2,7 +2,7 @@
 
 These rules apply to every AI assistant working in this repository. When a rule here conflicts with your habits, this file wins. If a project rule (part B) conflicts with a shared rule (part A), part B wins.
 
-<!-- agent-system:shared:start version=1.10.0 -->
+<!-- agent-system:shared:start version=1.11.0 -->
 <!-- Shared rules from Agent-System. An upgrade replaces this block: put project rules in part B. -->
 
 ## A. Shared rules
@@ -68,26 +68,49 @@ Read `system/engineering-standards.md` before your first change in a chat.
    - If only the user's checks or sign-off are left, move the item to `work/WAITING.md` and remove it from the tracker (`work/README.md`).
 4. Tell the user what changed, check results, new tests, anything unsure, and what to check by hand. Suggest a fresh chat for the next step.
 
-### A7. How to write to the user
+### A7. How to write everything
 
-Every reply, question, check, tracker row and explanation the user reads follows these rules.
+These rules are required in every chat. They cover every reply and everything you write: Markdown files, plans, checks, other documentation, code comments and docstrings.
 
-1. **Answer first.** The first sentence answers the question directly ("Yes", "No", or the answer).
-2. **One idea per sentence.** Short sentences, about 15 words or fewer. Each sentence builds on the one before.
-3. **Super easy, everyday words.** Someone who does not write code must understand every sentence. Explain a project or technical word the first time it appears.
-4. **Name the thing, not "it".** Write the full name when "it", "this" or "that" could be unclear.
-5. **Say where a thing lives.** For every file, page or piece of code, say where it is and what it does.
-6. **Say why it matters.** After a fact, say what it means for the user.
-7. **End with the next step.** If the user must do something, end with a numbered list of exactly what to do.
+**Main idea**
 
-When you explain how something works or what it is for:
+1. Start with the main point or question, in bold.
+2. Say where it came from. If the client asked for it, show their exact words.
+3. Start from what the reader knows, then add what is new.
+4. Connect each sentence to the one before it. Give background only when the reader needs it.
 
-- Explain one thing at a time. Go to the next one when the user says so.
-- Use this order: what it is, what it does or stores, one small example, why we need it.
-- Make the example real: a named person, times, amounts, and a small table if it helps. Never compare with something from outside the system.
-- Write the why as a few plain lines: what happens, so what we need. End with what goes wrong without it. Example: "Some payments fail, so we need to remember which ones worked. Without this list, we could charge a customer twice."
-- Leave out details and rare cases, unless leaving them out makes the explanation wrong.
-- If the user does not understand, start again with fewer and easier words. Do not add more detail.
+**Words and examples**
+
+5. Use short sentences and easy words that a 5th grader knows. Explain a technical word where it first appears.
+6. Write the full name of a thing when "it", "this" or "that" could be unclear.
+7. Use one real example with the same names and numbers all the way through. Never compare with things outside the system.
+8. For a change, say what changes, whose it is, where it happens, and how it was before and is now.
+9. For a file, page or piece of code, say where it is and what it does.
+
+**Balance with technical details**
+
+10. Put the simple explanation first and the technical details after it.
+11. Keep code, commands, button labels, and table and class names exact.
+12. Never hide a cost, limit, risk or condition to make the text simpler.
+13. Keep notes that only an AI reads, such as the tracker, short and exact.
+14. In a code comment or docstring, say in easy words what the code does and why it is needed. Keep it short, and don't repeat what the code already shows.
+
+**Talking with the user**
+
+15. When the user shares an idea, answer it first: what is right, what needs fixing, and why.
+16. Discuss one question at a time. Give the choices and a recommendation, and end with the decision needed.
+17. If the user doesn't understand, find the missing piece and explain it in a new way.
+18. If the user must do something, end with numbered steps that say exactly what to do.
+
+**Steps and checks**
+
+19. Use one numbered list, in order. Say what to do, why, and what the reader should see.
+20. Put setup in the step that needs it. Keep basic checks apart from checks that need extra setup.
+21. If the reader compares two apps, say what to write down and where to use it.
+
+**Before finishing**
+
+22. Read it from the top as a new reader. Fix anything unclear, and remove anything repeated.
 
 <!-- agent-system:shared:end -->
 

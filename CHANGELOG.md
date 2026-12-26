@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.11.0 — 2026-12-26
+
+- A7 is now "How to write everything". It covers replies and all writing: documents, plans, checks, code comments and docstrings. It says to start with the main point, connect each sentence to the one before it, say whose change it is, put technical details after the simple explanation, never hide a cost or risk, and discuss one question at a time.
+- When the user does not understand, A7 now says to find the missing piece and explain it in a new way. This replaces "fewer words, no more detail".
+- Upgrading from 1.10.0: replace the shared block. If part B has its own writing rules, compare them with A7 and remove the repeated ones after the user agrees.
+
 ## 1.10.0 — 2026-12-24
 
 - A7 "How to write to the user" now asks for super easy, everyday words that someone who does not write code understands, and says how to explain something: one thing at a time; what it is, what it does, a small real example, then why we need it; no comparisons with outside things; fewer words, not more, when the user does not understand. Shorter wording for the older rules.
